@@ -22,7 +22,7 @@ Java 17, system `mvn` (no wrapper), parent `spring-boot-starter-parent` 3.5.16. 
 `ResumeParserTest`, a plain JUnit test of the resume parsing heuristics (no Spring context); nothing else
 is covered by tests.
 
-erupt comes in at `erupt.version` 2.2.0 in `pom.xml` (README.md still says 2.1.0; the pom is
+erupt comes in at `erupt.version` 2.5.0 in `pom.xml` (the pom is
 authoritative). If that version does not resolve, README.md says to install it from the erupt source repo:
 `mvn install -DskipTests -pl erupt-starter/erupt-spring-boot-starter,erupt-plugin/erupt-job,erupt-plugin/erupt-notice -am`.
 
