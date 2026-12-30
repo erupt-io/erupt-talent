@@ -169,10 +169,10 @@ mvn test
 
 ## 依赖说明
 
-- Erupt `2.1.0`（`erupt-spring-boot-starter` + `erupt-job` + `erupt-notice`），Java 17，Spring Boot 3.5.x
+- Erupt `2.5.0`（`erupt-spring-boot-starter` + `erupt-job` + `erupt-notice`），Java 17，Spring Boot 3.5.x
 - `freemarker`：看板 TPL 页面的模板引擎（erupt-tpl 中声明为 optional）
 - `pdfbox` / POI：简历附件正文提取
-- Erupt 2.1.0 若未发布到中央仓库，需先在 erupt 源码仓库执行：
+- Erupt 2.5.0 若未发布到中央仓库，需先在 erupt 源码仓库执行：
   `mvn install -DskipTests -pl erupt-starter/erupt-spring-boot-starter,erupt-plugin/erupt-job,erupt-plugin/erupt-notice -am`
 
 ### 开发期两个坑（已在代码注释中标注）
